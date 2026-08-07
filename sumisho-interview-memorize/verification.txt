@@ -1,0 +1,5 @@
+Verification after source comparison:
+- Q1-Q60: 60/60 exact question and answer match
+- 15 section headings: exact match
+- 10 usage rules: exact match
+- Final persona section restored verbatim
